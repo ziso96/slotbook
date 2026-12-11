@@ -1,0 +1,13 @@
+.env
+*.log
+/vendor/
+/node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.zip
+config.php
+uploads/*
+!uploads/.htaccess
+!uploads/index.html

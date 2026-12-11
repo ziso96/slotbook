@@ -1,0 +1,6 @@
+# Block sensitive files
+<FilesMatch "^(config\.php|schema\.sql|README\.md)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
+AddDefaultCharset UTF-8

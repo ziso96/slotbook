@@ -1,0 +1,4 @@
+# No PHP execution in uploaded images
+<FilesMatch "\.(php|phtml|phar|php\d)$">
+  Require all denied
+</FilesMatch>
